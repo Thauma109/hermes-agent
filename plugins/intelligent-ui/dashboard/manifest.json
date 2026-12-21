@@ -1,0 +1,7 @@
+{
+  "name": "intelligent-ui",
+  "label": "Intelligent UI",
+  "description": "Backend render store API for inline Intelligent UI directives.",
+  "version": "0.1.0",
+  "api": "plugin_api.py"
+}

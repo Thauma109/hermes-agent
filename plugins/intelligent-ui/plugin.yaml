@@ -1,0 +1,19 @@
+name: intelligent-ui
+version: "0.1.0"
+description: >-
+  Inline Generative / Intelligent UI for Hermes Desktop: lets the agent compose
+  interactive, stateful native cards (metrics, charts, tables, sliders, steppers,
+  diffs, timelines, comparisons, forms) plus sandboxed HTML widgets directly in
+  the conversation with bidirectional composer talk-back.
+author: "Thauma109"
+provides_tools:
+  - render_ui
+config_schema:
+  max_stored_renders:
+    type: int
+    default: 200
+    description: "Maximum number of saved UI specs kept per profile before oldest entries are pruned."
+  allow_html_escape_hatch:
+    type: bool
+    default: true
+    description: "Allow the render_ui tool to include sandboxed HTML nodes as an escape hatch for custom visuals."
